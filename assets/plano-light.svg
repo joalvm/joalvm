@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-labelledby="title">
+  <title id="title">Plano — In design. Desktop relational database modeler: diagrams, schema reading, DDL and migration scripts.</title>
+  <rect x="0.5" y="0.5" width="599" height="199" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="32" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="27" font-weight="650" letter-spacing="-0.4" fill="#1f2328">Plano</text>
+  <g transform="translate(463 34)">
+    <rect width="105" height="28" rx="14" fill="#fbefff"/>
+    <circle cx="16" cy="14" r="4" fill="#6639ba"/>
+    <text x="28" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#6639ba">In design</text>
+  </g>
+  <text font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="16" fill="#59636e">
+    <tspan x="32" y="98">Desktop relational database modeler: diagrams,</tspan>
+    <tspan x="32" y="122">schema reading, DDL and migration scripts.</tspan>
+  </text>
+    <rect x="32" y="146" width="101" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="82.5" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">TypeScript</text>
+    <rect x="141" y="146" width="54" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="168" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">Rust</text>
+    <rect x="203" y="146" width="77" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="241.5" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">Desktop</text>
+</svg>

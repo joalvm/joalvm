@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title">
+  <title id="title">Alejandro Vilchez — Software engineer building local-first desktop and developer tools</title>
+  <defs>
+    <pattern id="h-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#21262d"/>
+    </pattern>
+    <linearGradient id="h-fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="h-mask"><rect width="1280" height="320" fill="url(#h-fade)"/></mask>
+    <clipPath id="h-clip"><rect x="0.5" y="0.5" width="1279" height="319" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#h-clip)">
+    <rect width="1280" height="320" fill="#0d1117"/>
+    <rect width="1280" height="320" fill="url(#h-dots)" mask="url(#h-mask)"/>
+    
+  <g transform="translate(856 34)" opacity="0.55">
+    <rect width="360" height="216" rx="12" fill="#0d1117" stroke="#3d444d"/>
+  </g>
+  <g transform="translate(828 52)">
+    <rect width="372" height="224" rx="12" fill="#161b22" stroke="#30363d"/>
+    <line x1="0" y1="34" x2="372" y2="34" stroke="#30363d"/>
+    <circle cx="20" cy="17" r="4.5" fill="#3d444d"/>
+    <circle cx="36" cy="17" r="4.5" fill="#3d444d"/>
+    <circle cx="52" cy="17" r="4.5" fill="#3d444d"/>
+    <line x1="92" y1="34" x2="92" y2="224" stroke="#30363d"/>
+    <rect x="16" y="52" width="58" height="8" rx="4" fill="#2dd4bf" opacity="0.85"/>
+    <rect x="16" y="72" width="46" height="8" rx="4" fill="#3d444d"/>
+    <rect x="16" y="92" width="54" height="8" rx="4" fill="#3d444d"/>
+    <rect x="16" y="112" width="38" height="8" rx="4" fill="#3d444d"/>
+    <g stroke="#3d444d" stroke-width="1.5" fill="none">
+      <path d="M180 86 H214 V122 H244"/>
+      <path d="M180 92 H198 V160 H244"/>
+    </g>
+    <rect x="110" y="62" width="70" height="52" rx="6" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.5"/>
+    <rect x="120" y="74" width="34" height="6" rx="3" fill="#2dd4bf"/>
+    <rect x="120" y="88" width="48" height="5" rx="2.5" fill="#3d444d"/>
+    <rect x="120" y="99" width="40" height="5" rx="2.5" fill="#3d444d"/>
+    <rect x="244" y="104" width="104" height="40" rx="6" fill="#0d1117" stroke="#30363d"/>
+    <rect x="254" y="116" width="44" height="6" rx="3" fill="#9198a1"/>
+    <rect x="254" y="129" width="70" height="5" rx="2.5" fill="#3d444d"/>
+    <rect x="244" y="150" width="104" height="22" rx="6" fill="#0d1117" stroke="#30363d"/>
+    <rect x="254" y="158" width="58" height="6" rx="3" fill="#9198a1"/>
+    <line x1="92" y1="190" x2="372" y2="190" stroke="#30363d"/>
+    <text x="108" y="212" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#9198a1"><tspan fill="#2dd4bf">$</tspan> phpv use 8.5</text>
+    <rect x="216" y="201" width="8" height="15" rx="1" fill="#2dd4bf"/>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#30363d"/>
+  <rect x="72" y="84" width="36" height="4" rx="2" fill="#2dd4bf"/>
+  <text x="72" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="56" font-weight="650" letter-spacing="-1.2" fill="#f0f6fc">Alejandro Vilchez</text>
+  <text x="72" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="22" fill="#9198a1">Software engineer. I build local-first tools that run on your machine.</text>
+  <text x="72" y="248" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="14.5" fill="#656c76">Lima, Perú   /   Desktop &amp; developer tools   /   TypeScript · Go · Rust</text>
+</svg>

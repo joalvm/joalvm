@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200" role="img" aria-labelledby="title">
+  <title id="title">enhancr — Restructuring. AI video enhancement on your own machine: denoise, 2× upscale and frame interpolation.</title>
+  <rect x="0.5" y="0.5" width="599" height="199" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="32" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="27" font-weight="650" letter-spacing="-0.4" fill="#1f2328">enhancr</text>
+  <g transform="translate(434 34)">
+    <rect width="134" height="28" rx="14" fill="#fff8c5"/>
+    <circle cx="16" cy="14" r="4" fill="#9a6700"/>
+    <text x="28" y="19" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#9a6700">Restructuring</text>
+  </g>
+  <text font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif" font-size="16" fill="#59636e">
+    <tspan x="32" y="98">AI video enhancement on your own machine:</tspan>
+    <tspan x="32" y="122">denoise, 2× upscale and frame interpolation.</tspan>
+  </text>
+    <rect x="32" y="146" width="101" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="82.5" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">TypeScript</text>
+    <rect x="141" y="146" width="69" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="175.5" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">Python</text>
+    <rect x="218" y="146" width="77" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+    <text x="256.5" y="163.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#59636e">Desktop</text>
+</svg>
