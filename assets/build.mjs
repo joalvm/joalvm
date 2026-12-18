@@ -1,11 +1,10 @@
 // Draws the header and the project cards of the profile, light and dark.
 // Run: node assets/build.mjs  (writes the SVG files next to this script)
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const PHOTO = `data:image/jpeg;base64,${readFileSync(join(HERE, 'photo.jpg')).toString('base64')}`;
 
 const SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif";
 const MONO = "ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace";
@@ -148,15 +147,13 @@ function header(theme) {
     ${windowArt(t)}
   </g>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="16" fill="none" stroke="${t.border}"/>
-  <defs><clipPath id="h-photo"><circle cx="144" cy="160" r="72"/></clipPath></defs>
-  <circle cx="144" cy="160" r="79" fill="none" stroke="${t.accent}" stroke-width="2"/>
-  <image href="${PHOTO}" x="72" y="88" width="144" height="144" clip-path="url(#h-photo)" preserveAspectRatio="xMidYMid slice"/>
-  <text x="256" y="136" font-family="${SANS}" font-size="56" font-weight="650" letter-spacing="-1.2" fill="${t.text}">Alejandro Vilchez</text>
+  <rect x="72" y="74" width="36" height="4" rx="2" fill="${t.accent}"/>
+  <text x="72" y="140" font-family="${SANS}" font-size="56" font-weight="650" letter-spacing="-1.2" fill="${t.text}">Alejandro Vilchez</text>
   <text font-family="${SANS}" font-size="20" fill="${t.muted}">
-    <tspan x="256" y="178">Backend engineer and software architect.</tspan>
-    <tspan x="256" y="204">APIs, real-time services and developer tools.</tspan>
+    <tspan x="72" y="186">Backend engineer and software architect.</tspan>
+    <tspan x="72" y="214">APIs, real-time services and developer tools.</tspan>
   </text>
-  <text x="256" y="246" font-family="${MONO}" font-size="14.5" fill="${t.faint}">${meta.join('   /   ')}</text>
+  <text x="72" y="256" font-family="${MONO}" font-size="14.5" fill="${t.faint}">${meta.join('   /   ')}</text>
 </svg>
 `;
 }
