@@ -1,10 +1,11 @@
 // Draws the header and the project cards of the profile, light and dark.
 // Run: node assets/build.mjs  (writes the SVG files next to this script)
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
+const PHOTO = `data:image/jpeg;base64,${readFileSync(join(HERE, 'photo.jpg')).toString('base64')}`;
 
 const SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Inter, Arial, sans-serif";
 const MONO = "ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, monospace";
@@ -137,7 +138,7 @@ function header(theme) {
     const t = THEMES[theme];
     const width = 1280;
     const height = 320;
-    const meta = ['Lima, Perú', 'Desktop &amp; developer tools', 'TypeScript · Go · Rust'];
+    const meta = ['Lima, Perú', 'TypeScript · Go · Rust'];
 
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title">
   <title id="title">Alejandro Vilchez — Software engineer building local-first desktop and developer tools</title>${grid('h', t, width, height)}
@@ -147,10 +148,15 @@ function header(theme) {
     ${windowArt(t)}
   </g>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="16" fill="none" stroke="${t.border}"/>
-  <rect x="72" y="84" width="36" height="4" rx="2" fill="${t.accent}"/>
-  <text x="72" y="152" font-family="${SANS}" font-size="56" font-weight="650" letter-spacing="-1.2" fill="${t.text}">Alejandro Vilchez</text>
-  <text x="72" y="196" font-family="${SANS}" font-size="22" fill="${t.muted}">Software engineer. I build local-first tools that run on your machine.</text>
-  <text x="72" y="248" font-family="${MONO}" font-size="14.5" fill="${t.faint}">${meta.join('   /   ')}</text>
+  <defs><clipPath id="h-photo"><circle cx="144" cy="160" r="72"/></clipPath></defs>
+  <circle cx="144" cy="160" r="79" fill="none" stroke="${t.accent}" stroke-width="2"/>
+  <image href="${PHOTO}" x="72" y="88" width="144" height="144" clip-path="url(#h-photo)" preserveAspectRatio="xMidYMid slice"/>
+  <text x="256" y="136" font-family="${SANS}" font-size="56" font-weight="650" letter-spacing="-1.2" fill="${t.text}">Alejandro Vilchez</text>
+  <text font-family="${SANS}" font-size="20" fill="${t.muted}">
+    <tspan x="256" y="178">Software engineer. I build local-first desktop</tspan>
+    <tspan x="256" y="204">and developer tools that run on your machine.</tspan>
+  </text>
+  <text x="256" y="246" font-family="${MONO}" font-size="14.5" fill="${t.faint}">${meta.join('   /   ')}</text>
 </svg>
 `;
 }
