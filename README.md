@@ -3,7 +3,16 @@
   <img alt="Alejandro Vilchez — Software engineer building local-first desktop and developer tools" src="assets/header-light.svg" width="100%">
 </picture>
 
-I design and build tools end to end: the architecture, the tests, the installer and the release pipeline. What I make runs on your machine, with no account and no cloud in between.
+I design backends and the architecture around them: APIs, real-time services, data models, and the tests and pipelines that keep them shipping. On my own time I build local-first developer tools that run on your machine.
+
+**Open to:** senior backend, full-stack TypeScript, and software architect or tech lead roles. Remote, any country (Lima, UTC−5).
+
+## Stack
+
+- **Main:**
+  - TypeScript and Node.js, with NestJS for REST APIs and WebSocket services;
+  - PHP and Laravel, for full-stack applications and APIs.
+- **Also:** Go (about a year; [phpv](https://github.com/joalvm/phpv) is written in it), React and Electron, PostgreSQL.
 
 ## Projects
 

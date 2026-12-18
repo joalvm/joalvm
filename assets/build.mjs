@@ -138,10 +138,10 @@ function header(theme) {
     const t = THEMES[theme];
     const width = 1280;
     const height = 320;
-    const meta = ['Lima, Perú', 'TypeScript · Go · Rust'];
+    const meta = ['Lima, Perú', 'TypeScript · Node.js · PHP · Go'];
 
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title">
-  <title id="title">Alejandro Vilchez — Software engineer building local-first desktop and developer tools</title>${grid('h', t, width, height)}
+  <title id="title">Alejandro Vilchez — Backend engineer and software architect</title>${grid('h', t, width, height)}
   <g clip-path="url(#h-clip)">
     <rect width="${width}" height="${height}" fill="${t.bg}"/>
     <rect width="${width}" height="${height}" fill="url(#h-dots)" mask="url(#h-mask)"/>
@@ -153,8 +153,8 @@ function header(theme) {
   <image href="${PHOTO}" x="72" y="88" width="144" height="144" clip-path="url(#h-photo)" preserveAspectRatio="xMidYMid slice"/>
   <text x="256" y="136" font-family="${SANS}" font-size="56" font-weight="650" letter-spacing="-1.2" fill="${t.text}">Alejandro Vilchez</text>
   <text font-family="${SANS}" font-size="20" fill="${t.muted}">
-    <tspan x="256" y="178">Software engineer. I build local-first desktop</tspan>
-    <tspan x="256" y="204">and developer tools that run on your machine.</tspan>
+    <tspan x="256" y="178">Backend engineer and software architect.</tspan>
+    <tspan x="256" y="204">APIs, real-time services and developer tools.</tspan>
   </text>
   <text x="256" y="246" font-family="${MONO}" font-size="14.5" fill="${t.faint}">${meta.join('   /   ')}</text>
 </svg>
